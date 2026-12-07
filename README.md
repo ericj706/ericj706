@@ -1,5 +1,5 @@
-<h1 align="center">안녕하세요, ericj706입니다 👋</h1>
-<p align="center"><strong>Java · Spring 백엔드와 React 프런트엔드를 공부하고 있습니다.</strong></p>
+<h1 align="center">안녕하세요, 최정우입니다!!</h1>
+<p align="center"><strong>Java · Spring · Python 공부하고 있습니다.</strong></p>
 <p align="center"><a href="https://github.com/ericj706/chagok_app">차곡 프로젝트 ↗</a> · <a href="https://github.com/ericj706?tab=repositories">전체 저장소 ↗</a></p>
 
 ---
