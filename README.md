@@ -19,9 +19,6 @@
 - **기술 스택** · Python, pandas, GeoPandas, scikit-learn, PuLP, HTML/CSS/JavaScript
 - **서비스 아키텍처** · 공간 데이터 수집·격자 전처리 → KDE·PCA 기반 수요 지수 산정 → 예산 제약을 반영한 입지 최적화 → JSON·JS 결과 생성 → 지도·차트 대시보드에서 시각화
 
-#### 시연 링크
-
-#### 그 외 참고 링크
 
 ### [QFLOW](https://github.com/ericj706/qflow_spring1)
 
@@ -35,10 +32,7 @@
 
 - **기술 스택** · React, Java 17, Spring Boot, Spring Data JPA, MySQL, Gradle
 - **서비스 아키텍처** · React 모니터링 화면 → Spring Boot REST API → Controller → Service → Repository(JPA) → MySQL. 시뮬레이션 스케줄러도 같은 REST API를 호출해 공정별 측정값을 저장합니다.
-
-#### 시연 링크
-
-#### 그 외 참고 링크
+  
 
 ### [차곡](https://github.com/ericj706/chagok_app)
 
@@ -53,12 +47,9 @@
 - **기술 스택** · Flutter, Dart
 - **서비스 아키텍처** · 앱 시작 → 로그인·차량 등록 화면 → 메인 화면. 프로토타입의 로그인 상태와 차량 정보는 앱 내부 상태에서 관리합니다.
 
-#### 시연 링크
-
-#### 그 외 참고 링크
 
 ## 📚 개발 학습 기록
-- **Notion 개념공부** · (https://app.notion.com/p/KDT-b2964de359b783e7806c81ed5fef2c04)
+- **Notion:개념공부** · (https://app.notion.com/p/KDT-b2964de359b783e7806c81ed5fef2c04)
 - **백엔드** · [Java 백엔드](https://github.com/ericj706/2026_BackEnd) / [Spring Web](https://github.com/ericj706/2026_Springweb)
 - **프런트엔드** · [JavaScript](https://github.com/ericj706/2026_FrontEnd) / [React](https://github.com/ericj706/2026_React)
 - **Python** · [Python 학습 기록](https://github.com/ericj706/2026_Python)
