@@ -2,6 +2,8 @@
 <p align="center"><strong>Java · Spring · Python 공부하고 있습니다.</strong></p>
 <p align="center"><a href="#-프로젝트">프로젝트 보기 ↓</a> · <a href="https://github.com/ericj706?tab=repositories">전체 저장소 ↗</a></p>
 
+![GitHub 3D 기여 그래프](./profile-3d-contrib/profile-night-rainbow.svg)
+
 ---
 
 ## 🚀 프로젝트
