@@ -19,7 +19,7 @@
 - **서비스 아키텍처** · 공간 데이터 수집·격자 전처리 → KDE·PCA 기반 수요 지수 산정 → 예산 제약을 반영한 입지 최적화 → JSON·JS 결과 생성 → 지도·차트 대시보드에서 시각화
 
 
-### [QFLOW](https://github.com/ericj706/qflow_spring1)
+### [QFLOW](https://github.com/ericj706/qflow_spring1/tree/jeongwoo)
 
 #### 프로젝트 소개
 
