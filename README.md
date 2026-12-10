@@ -33,7 +33,7 @@
 - **서비스 아키텍처** · React 모니터링 화면 → Spring Boot REST API → Controller → Service → Repository(JPA) → MySQL. 시뮬레이션 스케줄러도 같은 REST API를 호출해 공정별 측정값을 저장합니다.
   
 
-### [차곡](https://github.com/ericj706/chagok_app)
+### [차곡](https://github.com/ericj706/chagok_java)
 
 #### 프로젝트 소개
 
