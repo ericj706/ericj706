@@ -5,7 +5,7 @@
 
 ## 🚀 프로젝트
 
-### [차지解:해 (ChargeSolution)](https://github.com/ericj706/ChargeSolution)
+### [차지解:해 (ChargeSolution)](https://github.com/ericj706/ChargeSolution/tree/jeongwoo)
 
 #### 프로젝트 소개
 
@@ -25,7 +25,7 @@
 
 - **주제** · 생산 LOT의 진행 상황과 공정별 검사 결과를 추적하는 품질 모니터링 프로젝트입니다.
 - **배경** · 원료 칭량부터 최종 포장 검사까지 공정별 측정값, 검사 승인, 이상 알람을 LOT 단위로 확인할 수 있도록 구성했습니다.
-- **역할** · Spring 백엔드 개발에 참여하고 로그인 및 접근 권한 처리 로직을 수정했습니다.
+- **역할** · Spring 백엔드 개발에 참여하고 공정의 전과정의 흐름 처리를 맡았습니다.
 
 #### 기술 스택 및 서비스 아키텍처
 
