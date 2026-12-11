@@ -36,13 +36,16 @@ LEVELS = {
     "FOURTH_QUARTILE": 4,
 }
 
-# GitHub's default dark theme, from --contribution-default-bgColor-1 to -4.
-GREENS = ("#033a16", "#196c2e", "#2ea043", "#56d364")
+TITLE = "JeongWoo's Lawn"
+# Lift the darker GitHub greens so low-activity days still read against the card.
+GREENS = ("#26753b", "#34934c", "#44b256", "#56d364")
 WIDTH = 1184
-HEIGHT = 294
+HEIGHT = 314
 FIRST_WEEK_X = 89
 FIRST_ROW_Y = 118
-ROW_STEP = 19
+ROW_STEP = 22
+TUFT_SCALE = 1.2
+FOOTER_Y = HEIGHT - 21
 OUTPUT = Path(__file__).resolve().parents[1] / "profile-3d-contrib" / "profile-lawn.svg"
 
 GRASS = """
@@ -116,7 +119,7 @@ def render_lawn(days: list[Day]) -> str:
         f'<svg xmlns="http://www.w3.org/2000/svg" '
         f'xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {WIDTH} {HEIGHT}" '
         f'width="{WIDTH}" height="{HEIGHT}" role="img" aria-labelledby="title desc">',
-        '<title id="title">GitHub contribution lawn</title>',
+        f'<title id="title">{TITLE}</title>',
         f'<desc id="desc">{total:,} contributions from {first} to {last}. '
         'Each grass tuft represents one active day. Brighter grass means more contributions.</desc>',
         f"<defs>\n{GRASS}\n</defs>",
@@ -124,7 +127,7 @@ def render_lawn(days: list[Day]) -> str:
         'rx="17" fill="#0d1117" stroke="#30363d"/>',
         '<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">',
         '<text x="33" y="43" fill="#e6edf3" font-size="25" '
-        'font-weight="650">Contribution lawn</text>',
+        f'font-weight="650">{TITLE}</text>',
         f'<text x="{WIDTH - 33}" y="42" text-anchor="end" fill="#e6edf3" '
         f'font-size="16" font-weight="600">{total:,} contributions</text>',
         '<g fill="#9ba5ae" font-size="13">',
@@ -150,12 +153,12 @@ def render_lawn(days: list[Day]) -> str:
             continue
 
         color = GREENS[day.level - 1]
-        size = .76 + .12 * day.level + .004 * min(day.count, 30)
+        height_scale = TUFT_SCALE * (.76 + .12 * day.level + .004 * min(day.count, 30))
         tilt = -1 if (week + row) % 3 == 0 else 1
         extra_blade = '<use xlink:href="#blade"/>' if day.level >= 3 else ""
         elements.append(
             f'<g fill="{color}" transform="translate({x:.1f} {y}) '
-            f'scale({tilt} {size:.2f})">'
+            f'scale({tilt * TUFT_SCALE:.1f} {height_scale:.2f})">'
             f"<title>{day.date} · {day.count} {'contribution' if day.count == 1 else 'contributions'}</title>"
             f'<use xlink:href="#tuft"/>{extra_blade}</g>'
         )
@@ -163,17 +166,20 @@ def render_lawn(days: list[Day]) -> str:
     elements.extend(
         (
             "</g>",
-            f'<path d="M33 252H{WIDTH - 33}" stroke="#21262d"/>',
-            f'<text x="33" y="275" fill="#9ba5ae" font-size="12">{first} – {last}</text>',
+            f'<path d="M33 {FOOTER_Y - 23}H{WIDTH - 33}" stroke="#21262d"/>',
+            f'<text x="33" y="{FOOTER_Y}" fill="#9ba5ae" font-size="12">{first} – {last}</text>',
             '<g fill="#9ba5ae" font-size="12">',
-            '<text x="1002" y="275">Less</text>',
-            '<text x="1123" y="275">More</text>',
+            f'<text x="1002" y="{FOOTER_Y}">Less</text>',
+            f'<text x="1123" y="{FOOTER_Y}">More</text>',
             "</g>",
         )
     )
     for index, color in enumerate(GREENS):
         x = 1041 + 22 * index
-        elements.append(f'<use xlink:href="#tuft" x="{x}" y="275" fill="{color}"/>')
+        elements.append(
+            f'<use xlink:href="#tuft" fill="{color}" '
+            f'transform="translate({x} {FOOTER_Y}) scale({TUFT_SCALE} {TUFT_SCALE})"/>'
+        )
 
     elements.extend(("</g>", "</svg>"))
     return "\n".join(elements) + "\n"
