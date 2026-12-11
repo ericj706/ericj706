@@ -2,6 +2,7 @@
 <p align="center"><strong>Java · Spring · Python 공부하며 개발하고 있습니다.</strong></p>
 <p align="center"> <a href="https://github.com/ericj706?tab=repositories">전체 저장소 ↗</a></p>
 
+![기여가 많은 날일수록 잔디 잎이 밝고 풍성해지는 GitHub 기여 달력](./profile-3d-contrib/profile-lawn.svg)
 
 ## 🚀 프로젝트
 
