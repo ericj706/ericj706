@@ -50,6 +50,14 @@ OUTPUT = Path(__file__).resolve().parents[1] / "profile-3d-contrib" / "profile-l
 
 GRASS = """
 <path id="soil" d="M-3.6 0a3.6 1.5 0 1 0 7.2 0a3.6 1.5 0 1 0-7.2 0Z"/>
+<g id="soil-bed">
+  <path fill="#836448" d="M-9.7 1.1C-9.7-.5-6-1.9-2.5-1.6C0-2.6 4.1-2.4 5.8-1.7C8-1.3 9.7-.1 9.6 1.1C9.4 2.7 6 3.8 2.9 3.65C.2 4.72-4.8 4.12-7.8 3.13C-9 2.7-9.7 2-9.7 1.1Z"/>
+  <path fill="#cbaa84" d="M-9.5.5C-9.1-.88-6-2.35-2.4-2.05C0-2.95 3.8-2.95 5.9-2.17C8-1.78 9.4-.73 9.4.43C9.3 1.9 5.9 3.06 2.8 2.82C.2 3.9-4.7 3.4-7.7 2.5C-8.9 2.05-9.6 1.35-9.5.5Z"/>
+  <path fill="#e9cead" opacity=".63" d="M-8.4.4C-7.9-.6-6.6-.9-5.7-.9C-6-.3-7.2.6-8.4.4Z"/>
+  <ellipse cx="-5.1" cy="1.55" rx=".6" ry=".34" fill="#896647" opacity=".76"/>
+  <ellipse cx="5.8" cy="1.1" rx=".64" ry=".36" fill="#896647" opacity=".73"/>
+  <ellipse cx="3.3" cy="2" rx=".43" ry=".3" fill="#f0d6b3" opacity=".8"/>
+</g>
 <g id="tuft">
   <ellipse cy="0.5" rx="6.3" ry="1.6" opacity=".31"/>
   <path opacity=".69" d="M-.6 .4C-2-3.8-4.2-7.4-7.6-8.5C-4.2-8.7-1.3-5.7.9.2Z"/>
@@ -152,6 +160,7 @@ def render_lawn(days: list[Day]) -> str:
             elements.append(f'<use xlink:href="#soil" x="{x:.1f}" y="{y}"/>')
             continue
 
+        elements.append(f'<use xlink:href="#soil-bed" x="{x:.1f}" y="{y}"/>')
         color = GREENS[day.level - 1]
         height_scale = TUFT_SCALE * (.76 + .12 * day.level + .004 * min(day.count, 30))
         tilt = -1 if (week + row) % 3 == 0 else 1
