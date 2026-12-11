@@ -49,7 +49,6 @@
 - **Python AI·API 서버** · Python, PyTorch, Ultralytics YOLO, EasyOCR, OpenCV, NumPy, ONNX·ONNX Runtime, FastAPI, Pydantic, Uvicorn. 차량·주차면 탐지와 번호판 OCR 모델의 학습·추론 및 API 서빙에 사용합니다.
 - **DB·개발 환경** · PostgreSQL, Docker Desktop, Git·GitHub
 - **클라이언트** · React 관리자 웹, Flutter·Dart 고객 앱
-- 
 - **서비스 아키텍처** · React·Flutter → Spring Boot(JWT 인증·주차 업무 REST API) ↔ Python FastAPI(영상 전처리·객체 탐지·번호판 인식·ONNX 추론). Spring은 JPA로 PostgreSQL의 주차 데이터를 관리하고, 상태 변경과 관리자 알림을 SSE로 전달하는 구조입니다.
 
 
