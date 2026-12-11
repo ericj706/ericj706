@@ -40,11 +40,11 @@ TITLE = "JeongWoo's Lawn"
 # Lift the darker GitHub greens so low-activity days still read against the card.
 GREENS = ("#26753b", "#34934c", "#44b256", "#56d364")
 WIDTH = 1184
-HEIGHT = 314
+HEIGHT = 392
 FIRST_WEEK_X = 89
-FIRST_ROW_Y = 118
-ROW_STEP = 22
-TUFT_SCALE = 1.2
+FIRST_ROW_Y = 124
+ROW_STEP = 34
+TUFT_SCALE = 1.6
 FOOTER_Y = HEIGHT - 21
 OUTPUT = Path(__file__).resolve().parents[1] / "profile-3d-contrib" / "profile-lawn.svg"
 
@@ -166,16 +166,16 @@ def render_lawn(days: list[Day]) -> str:
     elements.extend(
         (
             "</g>",
-            f'<path d="M33 {FOOTER_Y - 23}H{WIDTH - 33}" stroke="#21262d"/>',
+            f'<path d="M33 {FOOTER_Y - 28}H{WIDTH - 33}" stroke="#21262d"/>',
             f'<text x="33" y="{FOOTER_Y}" fill="#9ba5ae" font-size="12">{first} – {last}</text>',
             '<g fill="#9ba5ae" font-size="12">',
-            f'<text x="1002" y="{FOOTER_Y}">Less</text>',
-            f'<text x="1123" y="{FOOTER_Y}">More</text>',
+            f'<text x="994" y="{FOOTER_Y}">Less</text>',
+            f'<text x="1137" y="{FOOTER_Y}">More</text>',
             "</g>",
         )
     )
     for index, color in enumerate(GREENS):
-        x = 1041 + 22 * index
+        x = 1037 + 27 * index
         elements.append(
             f'<use xlink:href="#tuft" fill="{color}" '
             f'transform="translate({x} {FOOTER_Y}) scale({TUFT_SCALE} {TUFT_SCALE})"/>'
