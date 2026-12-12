@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1184 392" width="1184" height="392" role="img" aria-labelledby="title desc">
 <title id="title">JeongWoo's Lawn</title>
-<desc id="desc">591 contributions from 2025-12-07 to 2026-12-11. Each grass tuft represents one active day. Brighter grass means more contributions.</desc>
+<desc id="desc">595 contributions from 2025-12-07 to 2026-12-12. Each grass tuft represents one active day. Brighter grass means more contributions.</desc>
 <defs>
 <path id="soil" d="M-3.6 0a3.6 1.5 0 1 0 7.2 0a3.6 1.5 0 1 0-7.2 0Z"/>
 <g id="soil-bed">
@@ -23,7 +23,7 @@
 <rect x=".5" y=".5" width="1183" height="391" rx="17" fill="#0d1117" stroke="#30363d"/>
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <text x="33" y="43" fill="#e6edf3" font-size="25" font-weight="650">JeongWoo's Lawn</text>
-<text x="1151" y="42" text-anchor="end" fill="#e6edf3" font-size="16" font-weight="600">591 contributions</text>
+<text x="1151" y="42" text-anchor="end" fill="#e6edf3" font-size="16" font-weight="600">595 contributions</text>
 <g fill="#9ba5ae" font-size="13">
 <text x="33" y="162">Mon</text>
 <text x="33" y="230">Wed</text>
@@ -518,9 +518,11 @@
 <g fill="#56d364" transform="translate(1146.4 260) scale(1.6 2.11)"><title>2026-12-10 · 20 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="1148.0" y="294"/>
 <g fill="#44b256" transform="translate(1148.0 294) scale(-1.6 1.89)"><title>2026-12-11 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<use xlink:href="#soil-bed" x="1149.6" y="328"/>
+<g fill="#26753b" transform="translate(1149.6 328) scale(1.6 1.43)"><title>2026-12-12 · 4 contributions</title><use xlink:href="#tuft"/></g>
 </g>
 <path d="M33 343H1151" stroke="#21262d"/>
-<text x="33" y="371" fill="#9ba5ae" font-size="12">2025-12-07 – 2026-12-11</text>
+<text x="33" y="371" fill="#9ba5ae" font-size="12">2025-12-07 – 2026-12-12</text>
 <g fill="#9ba5ae" font-size="12">
 <text x="994" y="371">Less</text>
 <text x="1137" y="371">More</text>
