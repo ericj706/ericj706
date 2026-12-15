@@ -2,12 +2,12 @@ name: Update contribution lawn
 
 on:
   schedule:
-    - cron: '17 18 * * *' # 03:17 KST
+    - cron: '2-57/5 * * * *'
   workflow_dispatch:
   push:
-    paths:
-      - '.github/workflows/profile-3d.yml'
-      - 'scripts/render_contribution_lawn.py'
+    branches: [main]
+    paths-ignore:
+      - 'profile-3d-contrib/profile-lawn.svg'
 
 permissions:
   contents: write
