@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1184 392" width="1184" height="392" role="img" aria-labelledby="title desc">
 <title id="title">JeongWoo's Lawn</title>
-<desc id="desc">606 contributions from 2025-12-14 to 2026-12-15. Each grass tuft represents one active day. Brighter grass means more contributions.</desc>
+<desc id="desc">611 contributions from 2025-12-14 to 2026-12-16. Each grass tuft represents one active day. Brighter grass means more contributions.</desc>
 <defs>
 <path id="soil" d="M-3.6 0a3.6 1.5 0 1 0 7.2 0a3.6 1.5 0 1 0-7.2 0Z"/>
 <g id="soil-bed">
@@ -23,7 +23,7 @@
 <rect x=".5" y=".5" width="1183" height="391" rx="17" fill="#0d1117" stroke="#30363d"/>
 <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
 <text x="33" y="43" fill="#e6edf3" font-size="25" font-weight="650">JeongWoo's Lawn</text>
-<text x="1151" y="42" text-anchor="end" fill="#e6edf3" font-size="16" font-weight="600">606 contributions</text>
+<text x="1151" y="42" text-anchor="end" fill="#e6edf3" font-size="16" font-weight="600">611 contributions</text>
 <g fill="#9ba5ae" font-size="13">
 <text x="33" y="162">Mon</text>
 <text x="33" y="230">Wed</text>
@@ -252,9 +252,9 @@
 <use xlink:href="#soil-bed" x="678.3" y="192"/>
 <g fill="#34934c" transform="translate(678.3 192) scale(1.6 1.64)"><title>2026-07-07 · 6 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="679.9" y="226"/>
-<g fill="#34934c" transform="translate(679.9 226) scale(1.6 1.65)"><title>2026-07-08 · 8 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(679.9 226) scale(1.6 1.84)"><title>2026-07-08 · 8 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="681.5" y="260"/>
-<g fill="#26753b" transform="translate(681.5 260) scale(-1.6 1.44)"><title>2026-07-09 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(681.5 260) scale(-1.6 1.63)"><title>2026-07-09 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="683.1" y="294"/>
 <g fill="#34934c" transform="translate(683.1 294) scale(1.6 1.64)"><title>2026-07-10 · 6 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="684.7" y="328"/>
@@ -264,28 +264,28 @@
 <use xlink:href="#soil-bed" x="698.5" y="192"/>
 <g fill="#34934c" transform="translate(698.5 192) scale(1.6 1.64)"><title>2026-07-14 · 6 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="700.1" y="226"/>
-<g fill="#26753b" transform="translate(700.1 226) scale(-1.6 1.43)"><title>2026-07-15 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(700.1 226) scale(-1.6 1.63)"><title>2026-07-15 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="701.7" y="260"/>
-<g fill="#34934c" transform="translate(701.7 260) scale(1.6 1.65)"><title>2026-07-16 · 8 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(701.7 260) scale(1.6 1.84)"><title>2026-07-16 · 8 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil" x="703.3" y="294"/>
 <use xlink:href="#soil" x="704.9" y="328"/>
 <use xlink:href="#soil" x="715.6" y="124"/>
 <use xlink:href="#soil-bed" x="717.2" y="158"/>
-<g fill="#26753b" transform="translate(717.2 158) scale(1.6 1.43)"><title>2026-07-20 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(717.2 158) scale(1.6 1.63)"><title>2026-07-20 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="718.8" y="192"/>
 <g fill="#44b256" transform="translate(718.8 192) scale(-1.6 1.86)"><title>2026-07-21 · 11 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="720.4" y="226"/>
-<g fill="#26753b" transform="translate(720.4 226) scale(1.6 1.43)"><title>2026-07-22 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(720.4 226) scale(1.6 1.63)"><title>2026-07-22 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="722.0" y="260"/>
 <g fill="#26753b" transform="translate(722.0 260) scale(1.6 1.42)"><title>2026-07-23 · 2 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="723.6" y="294"/>
-<g fill="#26753b" transform="translate(723.6 294) scale(-1.6 1.44)"><title>2026-07-24 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(723.6 294) scale(-1.6 1.63)"><title>2026-07-24 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="725.2" y="328"/>
 <use xlink:href="#soil" x="735.8" y="124"/>
 <use xlink:href="#soil-bed" x="737.4" y="158"/>
 <g fill="#26753b" transform="translate(737.4 158) scale(-1.6 1.42)"><title>2026-07-27 · 2 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="739.0" y="192"/>
-<g fill="#26753b" transform="translate(739.0 192) scale(1.6 1.43)"><title>2026-07-28 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(739.0 192) scale(1.6 1.63)"><title>2026-07-28 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="740.6" y="226"/>
 <g fill="#44b256" transform="translate(740.6 226) scale(1.6 1.86)"><title>2026-07-29 · 11 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="742.2" y="260"/>
@@ -297,51 +297,51 @@
 <use xlink:href="#soil-bed" x="757.6" y="158"/>
 <g fill="#26753b" transform="translate(757.6 158) scale(1.6 1.43)"><title>2026-08-03 · 3 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="759.2" y="192"/>
-<g fill="#26753b" transform="translate(759.2 192) scale(1.6 1.43)"><title>2026-08-04 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(759.2 192) scale(1.6 1.63)"><title>2026-08-04 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="760.8" y="226"/>
-<g fill="#26753b" transform="translate(760.8 226) scale(-1.6 1.44)"><title>2026-08-05 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(760.8 226) scale(-1.6 1.63)"><title>2026-08-05 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="762.4" y="260"/>
 <g fill="#34934c" transform="translate(762.4 260) scale(1.6 1.64)"><title>2026-08-06 · 7 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="764.0" y="294"/>
-<g fill="#26753b" transform="translate(764.0 294) scale(1.6 1.43)"><title>2026-08-07 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(764.0 294) scale(1.6 1.63)"><title>2026-08-07 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="765.6" y="328"/>
 <use xlink:href="#soil" x="776.2" y="124"/>
 <use xlink:href="#soil-bed" x="777.8" y="158"/>
-<g fill="#26753b" transform="translate(777.8 158) scale(1.6 1.43)"><title>2026-08-10 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(777.8 158) scale(1.6 1.63)"><title>2026-08-10 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="779.4" y="192"/>
-<g fill="#26753b" transform="translate(779.4 192) scale(-1.6 1.43)"><title>2026-08-11 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(779.4 192) scale(-1.6 1.63)"><title>2026-08-11 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="781.0" y="226"/>
-<g fill="#26753b" transform="translate(781.0 226) scale(1.6 1.44)"><title>2026-08-12 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(781.0 226) scale(1.6 1.63)"><title>2026-08-12 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="782.6" y="260"/>
-<g fill="#26753b" transform="translate(782.6 260) scale(1.6 1.43)"><title>2026-08-13 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(782.6 260) scale(1.6 1.63)"><title>2026-08-13 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="784.2" y="294"/>
-<g fill="#44b256" transform="translate(784.2 294) scale(-1.6 1.89)"><title>2026-08-14 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<g fill="#56d364" transform="translate(784.2 294) scale(-1.6 2.08)"><title>2026-08-14 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil" x="785.8" y="328"/>
 <use xlink:href="#soil-bed" x="796.4" y="124"/>
-<g fill="#26753b" transform="translate(796.4 124) scale(1.6 1.43)"><title>2026-08-16 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(796.4 124) scale(1.6 1.63)"><title>2026-08-16 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="798.0" y="158"/>
 <use xlink:href="#soil" x="799.6" y="192"/>
 <use xlink:href="#soil-bed" x="801.2" y="226"/>
 <g fill="#26753b" transform="translate(801.2 226) scale(1.6 1.43)"><title>2026-08-19 · 3 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="802.8" y="260"/>
-<g fill="#26753b" transform="translate(802.8 260) scale(-1.6 1.44)"><title>2026-08-20 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(802.8 260) scale(-1.6 1.63)"><title>2026-08-20 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="804.4" y="294"/>
-<g fill="#34934c" transform="translate(804.4 294) scale(1.6 1.65)"><title>2026-08-21 · 8 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(804.4 294) scale(1.6 1.84)"><title>2026-08-21 · 8 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil" x="806.0" y="328"/>
 <use xlink:href="#soil" x="816.6" y="124"/>
 <use xlink:href="#soil-bed" x="818.2" y="158"/>
-<g fill="#26753b" transform="translate(818.2 158) scale(1.6 1.43)"><title>2026-08-24 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(818.2 158) scale(1.6 1.63)"><title>2026-08-24 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="819.8" y="192"/>
-<g fill="#34934c" transform="translate(819.8 192) scale(1.6 1.66)"><title>2026-08-25 · 9 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(819.8 192) scale(1.6 1.85)"><title>2026-08-25 · 9 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="821.4" y="226"/>
-<g fill="#34934c" transform="translate(821.4 226) scale(-1.6 1.65)"><title>2026-08-26 · 8 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(821.4 226) scale(-1.6 1.84)"><title>2026-08-26 · 8 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="823.0" y="260"/>
-<g fill="#26753b" transform="translate(823.0 260) scale(1.6 1.44)"><title>2026-08-27 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(823.0 260) scale(1.6 1.63)"><title>2026-08-27 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="824.6" y="294"/>
 <use xlink:href="#soil" x="826.2" y="328"/>
 <use xlink:href="#soil" x="836.8" y="124"/>
 <use xlink:href="#soil-bed" x="838.4" y="158"/>
-<g fill="#26753b" transform="translate(838.4 158) scale(1.6 1.43)"><title>2026-08-31 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(838.4 158) scale(1.6 1.63)"><title>2026-08-31 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="840.0" y="192"/>
 <g fill="#26753b" transform="translate(840.0 192) scale(-1.6 1.41)"><title>2026-09-01 · 1 contribution</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="841.6" y="226"/>
@@ -361,7 +361,7 @@
 <use xlink:href="#soil-bed" x="863.4" y="260"/>
 <g fill="#26753b" transform="translate(863.4 260) scale(-1.6 1.42)"><title>2026-09-10 · 2 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="865.0" y="294"/>
-<g fill="#26753b" transform="translate(865.0 294) scale(1.6 1.43)"><title>2026-09-11 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(865.0 294) scale(1.6 1.63)"><title>2026-09-11 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="866.6" y="328"/>
 <use xlink:href="#soil" x="877.2" y="124"/>
 <use xlink:href="#soil-bed" x="878.8" y="158"/>
@@ -380,7 +380,7 @@
 <g fill="#26753b" transform="translate(899.1 158) scale(1.6 1.42)"><title>2026-09-21 · 2 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="900.7" y="192"/>
 <use xlink:href="#soil-bed" x="902.3" y="226"/>
-<g fill="#44b256" transform="translate(902.3 226) scale(1.6 1.89)"><title>2026-09-23 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<g fill="#56d364" transform="translate(902.3 226) scale(1.6 2.08)"><title>2026-09-23 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="903.9" y="260"/>
 <g fill="#26753b" transform="translate(903.9 260) scale(1.6 1.43)"><title>2026-09-24 · 3 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="905.5" y="294"/>
@@ -388,32 +388,32 @@
 <use xlink:href="#soil-bed" x="917.7" y="124"/>
 <g fill="#26753b" transform="translate(917.7 124) scale(1.6 1.42)"><title>2026-09-27 · 2 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="919.3" y="158"/>
-<g fill="#34934c" transform="translate(919.3 158) scale(-1.6 1.65)"><title>2026-09-28 · 8 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(919.3 158) scale(-1.6 1.84)"><title>2026-09-28 · 8 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="920.9" y="192"/>
 <g fill="#34934c" transform="translate(920.9 192) scale(1.6 1.64)"><title>2026-09-29 · 7 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="922.5" y="226"/>
-<g fill="#26753b" transform="translate(922.5 226) scale(1.6 1.43)"><title>2026-09-30 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(922.5 226) scale(1.6 1.63)"><title>2026-09-30 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="924.1" y="260"/>
-<g fill="#34934c" transform="translate(924.1 260) scale(-1.6 1.66)"><title>2026-10-01 · 10 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(924.1 260) scale(-1.6 1.86)"><title>2026-10-01 · 10 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="925.7" y="294"/>
-<g fill="#34934c" transform="translate(925.7 294) scale(1.6 1.66)"><title>2026-10-02 · 10 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(925.7 294) scale(1.6 1.86)"><title>2026-10-02 · 10 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil" x="927.3" y="328"/>
 <use xlink:href="#soil" x="937.9" y="124"/>
 <use xlink:href="#soil-bed" x="939.5" y="158"/>
-<g fill="#26753b" transform="translate(939.5 158) scale(1.6 1.43)"><title>2026-10-05 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(939.5 158) scale(1.6 1.63)"><title>2026-10-05 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="941.1" y="192"/>
-<g fill="#44b256" transform="translate(941.1 192) scale(1.6 1.88)"><title>2026-10-06 · 13 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<g fill="#56d364" transform="translate(941.1 192) scale(1.6 2.07)"><title>2026-10-06 · 13 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="942.7" y="226"/>
-<g fill="#34934c" transform="translate(942.7 226) scale(-1.6 1.66)"><title>2026-10-07 · 10 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(942.7 226) scale(-1.6 1.86)"><title>2026-10-07 · 10 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="944.3" y="260"/>
-<g fill="#34934c" transform="translate(944.3 260) scale(1.6 1.66)"><title>2026-10-08 · 9 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(944.3 260) scale(1.6 1.85)"><title>2026-10-08 · 9 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil" x="945.9" y="294"/>
 <use xlink:href="#soil" x="947.5" y="328"/>
 <use xlink:href="#soil" x="958.1" y="124"/>
 <use xlink:href="#soil-bed" x="959.7" y="158"/>
-<g fill="#34934c" transform="translate(959.7 158) scale(1.6 1.65)"><title>2026-10-12 · 8 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(959.7 158) scale(1.6 1.84)"><title>2026-10-12 · 8 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="961.3" y="192"/>
-<g fill="#44b256" transform="translate(961.3 192) scale(-1.6 1.87)"><title>2026-10-13 · 12 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<g fill="#56d364" transform="translate(961.3 192) scale(-1.6 2.06)"><title>2026-10-13 · 12 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="962.9" y="226"/>
 <g fill="#56d364" transform="translate(962.9 226) scale(1.6 2.17)"><title>2026-10-14 · 29 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="964.5" y="260"/>
@@ -427,25 +427,25 @@
 <use xlink:href="#soil-bed" x="981.5" y="192"/>
 <g fill="#26753b" transform="translate(981.5 192) scale(1.6 1.43)"><title>2026-10-20 · 3 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="983.1" y="226"/>
-<g fill="#26753b" transform="translate(983.1 226) scale(1.6 1.43)"><title>2026-10-21 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(983.1 226) scale(1.6 1.63)"><title>2026-10-21 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="984.7" y="260"/>
-<g fill="#26753b" transform="translate(984.7 260) scale(-1.6 1.44)"><title>2026-10-22 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(984.7 260) scale(-1.6 1.63)"><title>2026-10-22 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="986.3" y="294"/>
 <use xlink:href="#soil" x="987.9" y="328"/>
 <use xlink:href="#soil" x="998.5" y="124"/>
 <use xlink:href="#soil-bed" x="1000.1" y="158"/>
-<g fill="#26753b" transform="translate(1000.1 158) scale(1.6 1.44)"><title>2026-10-26 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(1000.1 158) scale(1.6 1.63)"><title>2026-10-26 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1001.7" y="192"/>
 <g fill="#26753b" transform="translate(1001.7 192) scale(1.6 1.43)"><title>2026-10-27 · 3 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1003.3" y="226"/>
 <g fill="#34934c" transform="translate(1003.3 226) scale(-1.6 1.64)"><title>2026-10-28 · 6 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1004.9" y="260"/>
-<g fill="#26753b" transform="translate(1004.9 260) scale(1.6 1.43)"><title>2026-10-29 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(1004.9 260) scale(1.6 1.63)"><title>2026-10-29 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="1006.5" y="294"/>
 <use xlink:href="#soil" x="1008.1" y="328"/>
 <use xlink:href="#soil" x="1018.7" y="124"/>
 <use xlink:href="#soil-bed" x="1020.3" y="158"/>
-<g fill="#26753b" transform="translate(1020.3 158) scale(1.6 1.43)"><title>2026-11-02 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(1020.3 158) scale(1.6 1.63)"><title>2026-11-02 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1021.9" y="192"/>
 <g fill="#26753b" transform="translate(1021.9 192) scale(-1.6 1.41)"><title>2026-11-03 · 1 contribution</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1023.5" y="226"/>
@@ -472,9 +472,9 @@
 <use xlink:href="#soil-bed" x="1060.8" y="158"/>
 <g fill="#26753b" transform="translate(1060.8 158) scale(1.6 1.41)"><title>2026-11-16 · 1 contribution</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1062.4" y="192"/>
-<g fill="#34934c" transform="translate(1062.4 192) scale(1.6 1.65)"><title>2026-11-17 · 8 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(1062.4 192) scale(1.6 1.84)"><title>2026-11-17 · 8 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="1064.0" y="226"/>
-<g fill="#26753b" transform="translate(1064.0 226) scale(-1.6 1.44)"><title>2026-11-18 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(1064.0 226) scale(-1.6 1.63)"><title>2026-11-18 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1065.6" y="260"/>
 <g fill="#26753b" transform="translate(1065.6 260) scale(1.6 1.41)"><title>2026-11-19 · 1 contribution</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil" x="1067.2" y="294"/>
@@ -490,7 +490,7 @@
 <use xlink:href="#soil" x="1089.0" y="328"/>
 <use xlink:href="#soil" x="1099.6" y="124"/>
 <use xlink:href="#soil-bed" x="1101.2" y="158"/>
-<g fill="#26753b" transform="translate(1101.2 158) scale(-1.6 1.44)"><title>2026-11-30 · 5 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(1101.2 158) scale(-1.6 1.63)"><title>2026-11-30 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1102.8" y="192"/>
 <g fill="#26753b" transform="translate(1102.8 192) scale(1.6 1.41)"><title>2026-12-01 · 1 contribution</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1104.4" y="226"/>
@@ -502,26 +502,27 @@
 <use xlink:href="#soil" x="1109.2" y="328"/>
 <use xlink:href="#soil" x="1119.8" y="124"/>
 <use xlink:href="#soil-bed" x="1121.4" y="158"/>
-<g fill="#44b256" transform="translate(1121.4 158) scale(1.6 1.89)"><title>2026-12-07 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<g fill="#56d364" transform="translate(1121.4 158) scale(1.6 2.08)"><title>2026-12-07 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="1123.0" y="192"/>
-<g fill="#34934c" transform="translate(1123.0 192) scale(1.6 1.66)"><title>2026-12-08 · 9 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#44b256" transform="translate(1123.0 192) scale(1.6 1.85)"><title>2026-12-08 · 9 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="1124.6" y="226"/>
-<g fill="#26753b" transform="translate(1124.6 226) scale(-1.6 1.43)"><title>2026-12-09 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(1124.6 226) scale(-1.6 1.63)"><title>2026-12-09 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1126.2" y="260"/>
 <g fill="#56d364" transform="translate(1126.2 260) scale(1.6 2.11)"><title>2026-12-10 · 20 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="1127.8" y="294"/>
-<g fill="#44b256" transform="translate(1127.8 294) scale(1.6 1.89)"><title>2026-12-11 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<g fill="#56d364" transform="translate(1127.8 294) scale(1.6 2.08)"><title>2026-12-11 · 15 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
 <use xlink:href="#soil-bed" x="1129.4" y="328"/>
-<g fill="#26753b" transform="translate(1129.4 328) scale(-1.6 1.43)"><title>2026-12-12 · 4 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#34934c" transform="translate(1129.4 328) scale(-1.6 1.63)"><title>2026-12-12 · 4 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1140.0" y="124"/>
 <g fill="#26753b" transform="translate(1140.0 124) scale(1.6 1.41)"><title>2026-12-13 · 1 contribution</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1141.6" y="158"/>
 <g fill="#26753b" transform="translate(1141.6 158) scale(1.6 1.41)"><title>2026-12-14 · 1 contribution</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1143.2" y="192"/>
-<g fill="#34934c" transform="translate(1143.2 192) scale(-1.6 1.66)"><title>2026-12-15 · 9 contributions</title><use xlink:href="#tuft"/></g>
+<g fill="#56d364" transform="translate(1143.2 192) scale(-1.6 2.07)"><title>2026-12-15 · 14 contributions</title><use xlink:href="#tuft"/><use xlink:href="#blade"/></g>
+<use xlink:href="#soil" x="1144.8" y="226"/>
 </g>
 <path d="M33 343H1151" stroke="#21262d"/>
-<text x="33" y="371" fill="#9ba5ae" font-size="12">2025-12-14 – 2026-12-15</text>
+<text x="33" y="371" fill="#9ba5ae" font-size="12">2025-12-14 – 2026-12-16</text>
 <g fill="#9ba5ae" font-size="12">
 <text x="994" y="371">Less</text>
 <text x="1137" y="371">More</text>
