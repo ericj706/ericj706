@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1184 392" width="1184" height="392" role="img" aria-labelledby="title desc">
 <title id="title">JeongWoo's Lawn</title>
-<desc id="desc">623 contributions from 2025-12-14 to 2026-12-17. Each grass tuft represents one active day. Brighter grass means more contributions.</desc>
+<desc id="desc">623 contributions from 2025-12-14 to 2026-12-18. Each grass tuft represents one active day. Brighter grass means more contributions.</desc>
 <defs>
 <path id="soil" d="M-3.6 0a3.6 1.5 0 1 0 7.2 0a3.6 1.5 0 1 0-7.2 0Z"/>
 <g id="soil-bed">
@@ -523,9 +523,10 @@
 <g fill="#34934c" transform="translate(1144.8 226) scale(1.6 1.63)"><title>2026-12-16 · 5 contributions</title><use xlink:href="#tuft"/></g>
 <use xlink:href="#soil-bed" x="1146.4" y="260"/>
 <g fill="#34934c" transform="translate(1146.4 260) scale(1.6 1.64)"><title>2026-12-17 · 7 contributions</title><use xlink:href="#tuft"/></g>
+<use xlink:href="#soil" x="1148.0" y="294"/>
 </g>
 <path d="M33 343H1151" stroke="#21262d"/>
-<text x="33" y="371" fill="#9ba5ae" font-size="12">2025-12-14 – 2026-12-17</text>
+<text x="33" y="371" fill="#9ba5ae" font-size="12">2025-12-14 – 2026-12-18</text>
 <g fill="#9ba5ae" font-size="12">
 <text x="994" y="371">Less</text>
 <text x="1137" y="371">More</text>
