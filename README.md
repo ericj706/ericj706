@@ -6,12 +6,40 @@
 
 ## 🛠️ 기술 스택
 
-| 분야 | 기술 |
-| :---: | :--- |
-| **언어** | <img src="https://skillicons.dev/icons?i=java" width="32" height="32" alt="Java" title="Java"> <img src="https://skillicons.dev/icons?i=py" width="32" height="32" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=js" width="32" height="32" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=dart" width="32" height="32" alt="Dart" title="Dart"> |
-| **백엔드** | <img src="https://skillicons.dev/icons?i=spring" width="32" height="32" alt="Spring Boot" title="Spring Boot"> <img src="https://skillicons.dev/icons?i=hibernate" width="32" height="32" alt="Hibernate" title="Hibernate"> <img src="https://skillicons.dev/icons?i=fastapi" width="32" height="32" alt="FastAPI" title="FastAPI"> |
-| **DB** | <img src="https://skillicons.dev/icons?i=mysql" width="32" height="32" alt="MySQL" title="MySQL"> <img src="https://skillicons.dev/icons?i=postgres" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"> |
-| **AI** | <img src="https://skillicons.dev/icons?i=pytorch" width="32" height="32" alt="PyTorch" title="PyTorch"> <img src="https://skillicons.dev/icons?i=opencv" width="32" height="32" alt="OpenCV" title="OpenCV"> <img src="https://skillicons.dev/icons?i=sklearn" width="32" height="32" alt="scikit-learn" title="scikit-learn"> |
+<table>
+<thead>
+<tr><th>분야</th><th colspan="4">기술</th></tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row" align="left">언어</th>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=java" width="32" height="32" alt="Java" title="Java"><br>Java</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=py" width="32" height="32" alt="Python" title="Python"><br>Python</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=js" width="32" height="32" alt="JavaScript" title="JavaScript"><br>JavaScript</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=dart" width="32" height="32" alt="Dart" title="Dart"><br>Dart</td>
+</tr>
+<tr>
+<th scope="row" align="left">백엔드</th>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=spring" width="32" height="32" alt="Spring Boot" title="Spring Boot"><br>Spring Boot</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=hibernate" width="32" height="32" alt="Hibernate" title="Hibernate"><br>Hibernate</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=fastapi" width="32" height="32" alt="FastAPI" title="FastAPI"><br>FastAPI</td>
+<td colspan="1"></td>
+</tr>
+<tr>
+<th scope="row" align="left">DB</th>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=mysql" width="32" height="32" alt="MySQL" title="MySQL"><br>MySQL</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=postgres" width="32" height="32" alt="PostgreSQL" title="PostgreSQL"><br>PostgreSQL</td>
+<td colspan="2"></td>
+</tr>
+<tr>
+<th scope="row" align="left">AI</th>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=pytorch" width="32" height="32" alt="PyTorch" title="PyTorch"><br>PyTorch</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=opencv" width="32" height="32" alt="OpenCV" title="OpenCV"><br>OpenCV</td>
+<td align="center" width="100"><img src="https://skillicons.dev/icons?i=sklearn" width="32" height="32" alt="scikit-learn" title="scikit-learn"><br>scikit-learn</td>
+<td colspan="1"></td>
+</tr>
+</tbody>
+</table>
 
 ## 💻 프로젝트
 
