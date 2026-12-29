@@ -73,7 +73,7 @@
 </table>
 
 ## 📚 개발 학습 기록
-- **Notion:개념공부** · (https://app.notion.com/p/KDT-b2964de359b783e7806c81ed5fef2c04)
+- **Notion:개념공부** · https://app.notion.com/p/KDT-b2964de359b783e7806c81ed5fef2c04
 - **백엔드** · [Java 백엔드](https://github.com/ericj706/2026_BackEnd) / [Spring Web](https://github.com/ericj706/2026_Springweb)
 - **프런트엔드** · [JavaScript](https://github.com/ericj706/2026_FrontEnd) / [React](https://github.com/ericj706/2026_React)
 - **Python** · [Python 학습 기록](https://github.com/ericj706/2026_Python)
