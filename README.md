@@ -65,6 +65,7 @@
 <a href="https://github.com/ericj706/chagok_python"><img alt="Python 저장소" src="https://img.shields.io/badge/Python-Repo-3776AB?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 <a href="https://github.com/ericj706/chagok_flutter"><img alt="Flutter (APP) 저장소" src="https://img.shields.io/badge/Flutter%20%28APP%29-Repo-027DFD?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 <a href="https://github.com/ericj706/chagok_react"><img alt="React (WEB) 저장소" src="https://img.shields.io/badge/React%20%28WEB%29-Repo-0288D1?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://github.com/ericj706/chagok_deploy"><img alt="CI/CD (Deploy) 저장소" src="https://img.shields.io/badge/CI%2FCD%20%28Deploy%29-Repo-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"></a>
 </p>
 </td>
 <td width="50%"></td>
