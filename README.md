@@ -35,12 +35,12 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><!-- 차지해 이미지 삽입 --> <a href="https://github.com/ericj706/ChargeSolution/tree/jeongwoo">차지解:해 · 전기차 충전소 입지 추천</a></h3>
+<h3><!-- 차지해 이미지 삽입 --> <a href="https://github.com/ericj706/ChargeSolution/tree/jeongwoo">차지解:해 · 전기차 충전소 입지 추천</a> <sub>팀장</sub></h3>
 <p>한정된 설치 예산으로 서울 강남구의 충전 수요에 대응하기 위해, 주·야간 수요를 분석해 신규 충전소 위치와 급속·완속 충전기 대수를 추천합니다.</p>
 <p><strong>담당</strong> · 공간 데이터 전처리, 충전 수요 추정, 후보지 최적화</p>
 <p><code>Python</code> <code>pandas</code> <code>GeoPandas</code> <code>scikit-learn</code> <code>PuLP</code> <code>JavaScript</code></p>
 <p>
-<a href="https://github.com/ericj706/ChargeSolution/tree/jeongwoo"><img alt="Project 저장소" src="https://img.shields.io/badge/Project-Repo-6DB33F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://github.com/ericj706/ChargeSolution/tree/jeongwoo"><img alt="Python 저장소" src="https://img.shields.io/badge/Project-Repo-6DB33F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
 </td>
 <td width="50%" valign="top">
