@@ -61,7 +61,8 @@
 <p><strong>담당</strong> · Spring 인증·인가 및 주차 API 개발, CI/CD·AWS 배포</p>
 <p><code>Java 21</code> <code>Spring Boot</code> <code>Spring Security</code> <code>JWT</code> <code>PostgreSQL</code> <code>FastAPI</code> <code>YOLO</code> <code>React</code> <code>Flutter</code> <code>GitHub Actions</code> <code>AWS</code></p>
 <p>
-<a href="https://github.com/ericj706/chagok_java"><img alt="Backend 저장소" src="https://img.shields.io/badge/Backend-Repo-6DB33F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://github.com/ericj706/chagok_java"><img alt="Java 저장소" src="https://img.shields.io/badge/Java-Repo-6DB33F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://github.com/ericj706/chagok_python"><img alt="Python 저장소" src="https://img.shields.io/badge/Python-Repo-3776AB?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 <a href="https://github.com/ericj706/chagok_flutter"><img alt="Flutter (APP) 저장소" src="https://img.shields.io/badge/Flutter%20%28APP%29-Repo-027DFD?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 <a href="https://github.com/ericj706/chagok_react"><img alt="React (WEB) 저장소" src="https://img.shields.io/badge/React%20%28WEB%29-Repo-0288D1?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 </p>
