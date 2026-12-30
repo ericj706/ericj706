@@ -1,29 +1,27 @@
 <h1 align="center">안녕하세요, 최정우입니다!!</h1>
-<p align="center"><strong>Java · Spring · Python · DB 농사를 짓고 있습니다.</strong></p>
+<p align="center"><strong>Java · Spring · Python · DB · FrontEnd</strong></p>
 <p align="center"> <a href="https://github.com/ericj706?tab=repositories">전체 저장소 ↗</a></p>
 
 ![기여가 많은 날일수록 잔디 잎이 밝고 풍성해지는 GitHub 기여 달력](./profile-3d-contrib/profile-lawn.svg)
 
 ## 🛠️ 기술 스택
 
+<h3 align="center">언어</h3>
 <p align="center">
-  <h3 align="center">언어</h3> <img src="./assets/tech-stack/languages.svg" width="320" height="56" alt="Java, Python, JavaScript, Dart">
+  <img src="./assets/tech-stack/languages.svg" width="320" height="56" alt="Java, Python, JavaScript, Dart">
 </p>
 
 <h3 align="center">백엔드</h3>
-
 <p align="center">
   <img src="./assets/tech-stack/backend.svg" width="240" height="56" alt="Spring Boot, Hibernate, FastAPI">
 </p>
 
 <h3 align="center">DB</h3>
-
 <p align="center">
   <img src="./assets/tech-stack/database.svg" width="160" height="56" alt="MySQL, PostgreSQL">
 </p>
 
 <h3 align="center">AI</h3>
-
 <p align="center">
   <img src="./assets/tech-stack/ai.svg" width="240" height="56" alt="PyTorch, OpenCV, scikit-learn">
 </p>
