@@ -55,7 +55,7 @@
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 <h3><a href="https://github.com/ericj706/chagok_java"><img src="./assets/project-logos/chagok-rounded.svg" width="36" height="34" align="middle" alt=""> 차곡 · 영상 기반 주차장 통합 관리</a> <sub>팀장</sub></h3>
 <p>대형 주차장의 빈자리 탐색과 영상 확인 부담을 줄이기 위해 차량·번호판·주차면을 영상으로 분석합니다. 웹은 입출차와 점유 현황을 관리하고, 앱은 주차 위치 확인과 정산을 지원합니다.</p>
 <p><strong>담당</strong> · Spring 인증·인가 및 주차 API 개발, CI/CD·AWS 배포</p>
@@ -68,12 +68,11 @@
 <a href="https://github.com/ericj706/chagok_deploy"><img alt="CI/CD (Deploy) 저장소" src="https://img.shields.io/badge/CI%2FCD%20%28Deploy%29-Repo-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"></a>
 </p>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
 ## 📚 개발 학습 기록
 - **Notion:개념공부** · https://app.notion.com/p/KDT-b2964de359b783e7806c81ed5fef2c04
-- **백엔드** · [Java 백엔드](https://github.com/ericj706/2026_BackEnd) / [Spring Web](https://github.com/ericj706/2026_Springweb)
+- **JAVA·Spring** · [Java 백엔드](https://github.com/ericj706/2026_BackEnd) / [Spring Web](https://github.com/ericj706/2026_Springweb)
 - **프런트엔드** · [JavaScript](https://github.com/ericj706/2026_FrontEnd) / [React](https://github.com/ericj706/2026_React)
-- **Python** · [Python 학습 기록](https://github.com/ericj706/2026_Python)
+- **Python·ML·DL** · [Python 학습 기록](https://github.com/ericj706/2026_Python)
