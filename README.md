@@ -32,7 +32,7 @@
 
 ## 💻 프로젝트
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/ericj706/ChargeSolution/tree/jeongwoo"><img src="./assets/project-logos/charge-solution-rounded.svg" width="37" height="34" align="middle" alt=""> 차지解:해 · 전기차 충전소 입지 추천</a> <sub>팀장</sub></h3>
@@ -55,7 +55,7 @@
 </td>
 </tr>
 <tr>
-<td width="100%" valign="top">
+<td colspan="2" width="100%" valign="top">
 <h3><a href="https://github.com/ericj706/chagok_java"><img src="./assets/project-logos/chagok-rounded.svg" width="36" height="34" align="middle" alt=""> 차곡 · 영상 기반 주차장 통합 관리</a> <sub>팀장</sub></h3>
 <p>대형 주차장의 빈자리 탐색과 영상 확인 부담을 줄이기 위해 차량·번호판·주차면을 영상으로 분석합니다. 웹은 입출차와 점유 현황을 관리하고, 앱은 주차 위치 확인과 정산을 지원합니다.</p>
 <p><strong>담당</strong> · Spring 인증·인가 및 주차 API 개발, CI/CD·AWS 배포</p>
