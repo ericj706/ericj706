@@ -6,10 +6,8 @@
 
 ## 🛠️ 기술 스택
 
-<h3 align="center">언어</h3>
-
 <p align="center">
-  <img src="./assets/tech-stack/languages.svg" width="320" height="56" alt="Java, Python, JavaScript, Dart">
+  <h3 align="center">언어</h3> <img src="./assets/tech-stack/languages.svg" width="320" height="56" alt="Java, Python, JavaScript, Dart">
 </p>
 
 <h3 align="center">백엔드</h3>
